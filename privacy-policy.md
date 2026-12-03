@@ -1,6 +1,6 @@
 # Privacy Policy — Simora
 
-_Last updated: 3 December 2026_
+_Last updated: 3 December 2026 (credits)_
 
 Simora ("the app", "we") lets you practise taking a medical history by talking to AI-simulated patients and getting AI feedback. This policy explains what data the app handles, why, and the choices you have. See also our [Terms of Use](terms.html).
 
@@ -16,6 +16,7 @@ Simora ("the app", "we") lets you practise taking a medical history by talking t
 | **Voice (only when you use the microphone)**: what you say to the patient | To let you talk instead of type | Your phone's own speech service (Google's on most Android phones) turns your words into text and gives the app only that text, which is then handled like anything you type. The app does not record or store audio. Patient replies are read aloud by your phone's own text-to-speech |
 | **Reported replies (only when you report one)**: the patient reply you reported, which case it came from, your user ID and the time | So the developer can fix cases or AI behaviour that went wrong | Google Cloud Firestore. Only the developer can read reports |
 | **Credits (when the app offers them)**: your credit balance, how many credits each session used, credits you were given (for example free credits or for watching a video), and your Google Play purchases of credit packs (order ID, product, date) | To let you buy and spend credits for practice sessions, and to restore them on a new phone | With your account in Google Cloud Firestore. **Payments are processed by Google Play: we never see or store your UPI, card or bank details** |
+| **Free-credit check (when the app offers credits)**: a one-way hash (SHA-256) of your Google email address, made on your phone | So free sign-up credits are given only once per Google account, even if an account is deleted and created again | Google Cloud Firestore. It contains no readable email and is **kept after you delete your account**, only for this check |
 | **Advertising (when the app shows ads)**: your phone's **advertising ID**, your IP address (from which an approximate location can be inferred), phone model, Android version, app version, and how you interact with ads (shown, tapped, watched) | To show ads, to give credits for videos you choose to watch, to measure ads and prevent ad fraud | Collected by **Google AdMob**. AdMob never receives your conversations, scores, feedback or account details |
 | **Crash reports and usage analytics**: when the app crashes, the error, app version, phone model and Android version; usage events such as app opens, screens viewed, sessions started and finished, with a random app-instance ID | To find and fix crashes and understand which features help | **Google Firebase Crashlytics** and **Google Analytics for Firebase**. They don't include your conversations, scores, feedback or account details |
 | **App preferences on the phone**: theme, hands-free setting, the voice chosen for each patient, and a cached copy of your history | To make the app work as you set it up and open quickly | On your phone only |
